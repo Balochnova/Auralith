@@ -1,0 +1,1 @@
+document.getElementById('actionBtn').addEventListener('click',()=>{alert('Auralith is working perfectly!');});
